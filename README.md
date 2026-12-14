@@ -47,6 +47,7 @@ dsh plugin --profile web add dsh-goalprior
 | **[Cross-League What-If Sandbox](https://goalprior.com/#tab=sandbox)** | Client-side $16\times 16$ Dixon-Coles matchup simulator across any two global clubs or national teams on home or neutral ground |
 | **[Stateless Shin (1993) Solver](https://goalprior.com/shin-calculator)** | Zero-backend 5-method normalization & 2D Newton-Raphson implied-$(\hat{\lambda}_H, \hat{\lambda}_A)$ inversion calculator |
 | **[Mathematical Whitepaper](https://goalprior.com/methodology)** | Full IPF + Empirical Bayes formulation and 93,577-match 10-bin calibration benchmark |
+| **[31-Year Empirical Research Hub](https://goalprior.com/research)** | Reproducible CC BY 4.0 data stories: [Global Home Advantage (γ) & Ghost-Stadium Atlas](https://goalprior.com/research/global-home-advantage-atlas) · [Dixon–Coles (ρ) Low-Score Excess Audit](https://goalprior.com/research/low-score-excess-dixon-coles) |
 | **[LLM & Agent Discovery Feeds](https://goalprior.com/llms-full.txt)** | [`/llms-full.txt`](https://goalprior.com/llms-full.txt) · [`/llms.txt`](https://goalprior.com/llms.txt) · [`/openapi.json`](https://goalprior.com/openapi.json) · [`/.well-known/agent-card.json`](https://goalprior.com/.well-known/agent-card.json) |
 
 ---

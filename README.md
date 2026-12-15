@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://goalprior.com"><img src="https://img.shields.io/badge/Live_Workbench-goalprior.com-0284c7?style=flat-square" alt="goalprior.com" /></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=goalprior"><img src="https://img.shields.io/badge/Official_MCP_Registry-com.goalprior%2Fmcp-10b981?style=flat-square" alt="Official MCP Registry" /></a>
+  <a href="https://pypi.org/project/goalprior/"><img src="https://img.shields.io/pypi/v/goalprior?style=flat-square&color=3775a9&label=PyPI%20goalprior" alt="PyPI goalprior" /></a>
   <a href="https://www.npmjs.com/package/goalprior-mcp"><img src="https://img.shields.io/npm/v/goalprior-mcp?style=flat-square&color=cb3837&label=npm%20goalprior-mcp" alt="npm goalprior-mcp" /></a>
   <a href="https://www.npmjs.com/package/dsh-goalprior"><img src="https://img.shields.io/npm/v/dsh-goalprior?style=flat-square&color=2563eb&label=npm%20dsh-goalprior" alt="npm dsh-goalprior" /></a>
   <a href="https://goalprior.com/methodology"><img src="https://img.shields.io/badge/93.5k_Blind_Log--Loss-1.02347-f59e0b?style=flat-square" alt="Out-of-sample Log-Loss 1.02347" /></a>
@@ -29,7 +30,9 @@ npx skills add gmhdsj/goalprior-agent-starter
 # 2. Remote Streamable HTTP MCP (Claude Code CLI / Cursor / VS Code / LobeChat)
 claude mcp add --transport http goalprior https://goalprior.com/mcp
 
-# 3. Zero-Dependency stdio MCP via npm (Claude Desktop / Cline / Cherry Studio / Zed)
+# 3. Zero-Dependency Python Quant SDK & stdio MCP (PyPI & npm)
+pip install goalprior
+uvx goalprior
 npx -y goalprior-mcp
 
 # 4. Google Gemini CLI Extension & DeepSeek Harness (dsh) Native Plugin
@@ -54,5 +57,5 @@ dsh plugin --profile web add dsh-goalprior
 
 ### Open-Source Ecosystem Repositories
 
-- **[`gmhdsj/goalprior-agent-starter`](https://github.com/gmhdsj/goalprior-agent-starter)** (`npm: goalprior-mcp`) — Keyless MCP `stdio` bridge, `SKILL.md` Agent Skill, Claude Code Plugin, Gemini CLI Extension, Python `uvx` client & Polymarket / Kalshi Independent Bayesian Prior starter kit.
+- **[`gmhdsj/goalprior-agent-starter`](https://github.com/gmhdsj/goalprior-agent-starter)** (`PyPI: goalprior` · `npm: goalprior-mcp`) — Pure-stdlib Python football quant SDK (`shin_devig`, `dixon_coles_matrix`, `invert_1x2_to_lambdas`), keyless MCP `stdio` bridge, `SKILL.md` Agent Skill, Claude Code Plugin, Gemini CLI Extension & Polymarket / Kalshi Independent Bayesian Prior starter kit.
 - **[`gmhdsj/dsh-goalprior`](https://github.com/gmhdsj/dsh-goalprior)** (`npm: dsh-goalprior`) — Official zero-dependency DeepSeek Harness (`dsh`) plugin with 4 concurrent-safe tools (`PTC run_code` ready).

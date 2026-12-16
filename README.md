@@ -12,6 +12,7 @@
   <a href="https://jsr.io/@goalprior/math"><img src="https://jsr.io/badges/@goalprior/math?style=flat-square" alt="JSR @goalprior/math" /></a>
   <a href="https://www.npmjs.com/package/@goalprior/math"><img src="https://img.shields.io/npm/v/@goalprior/math?style=flat-square&color=cb3837&label=npm%20%40goalprior%2Fmath" alt="npm @goalprior/math" /></a>
   <a href="https://www.npmjs.com/package/goalprior-mcp"><img src="https://img.shields.io/npm/v/goalprior-mcp?style=flat-square&color=cb3837&label=npm%20goalprior-mcp" alt="npm goalprior-mcp" /></a>
+  <a href="https://github.com/gmhdsj/goalprior-agent-starter/pkgs/container/goalprior-mcp"><img src="https://img.shields.io/badge/OCI_Container-ghcr.io%2Fgmhdsj%2Fgoalprior--mcp-2496ed?style=flat-square&logo=docker&logoColor=white" alt="GHCR goalprior-mcp" /></a>
   <a href="https://www.npmjs.com/package/dsh-goalprior"><img src="https://img.shields.io/npm/v/dsh-goalprior?style=flat-square&color=2563eb&label=npm%20dsh-goalprior" alt="npm dsh-goalprior" /></a>
   <a href="https://goalprior.com/methodology"><img src="https://img.shields.io/badge/93.5k_Blind_Log--Loss-1.02347-f59e0b?style=flat-square" alt="Out-of-sample Log-Loss 1.02347" /></a>
   <a href="https://x.com/GoalPrior_com"><img src="https://img.shields.io/badge/X-@GoalPrior__com-0f172a?style=flat-square" alt="X @GoalPrior_com" /></a>
@@ -33,12 +34,13 @@ npx skills add gmhdsj/goalprior-agent-starter
 # 2. Remote Streamable HTTP MCP (Claude Code CLI / Cursor / VS Code / LobeChat)
 claude mcp add --transport http goalprior https://goalprior.com/mcp
 
-# 3. Zero-Dependency Python & TypeScript Quant SDKs + stdio MCP (PyPI, JSR & npm)
+# 3. Zero-Dependency Python & TypeScript Quant SDKs + stdio / OCI Container MCP (PyPI, JSR, npm & GHCR)
 pip install goalprior
 npx jsr add @goalprior/math
 npm install @goalprior/math
 uvx goalprior
 npx -y goalprior-mcp
+docker run -i --rm ghcr.io/gmhdsj/goalprior-mcp:latest
 
 # 4. Google Gemini CLI Extension & DeepSeek Harness (dsh) Native Plugin
 gemini extensions install https://github.com/gmhdsj/goalprior-agent-starter
